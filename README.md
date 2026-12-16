@@ -10,7 +10,7 @@ empty name. No dependencies.
 
 ```toml
 [dependencies]
-"github.com/martian56/raven-ini" = "v0.7.0"
+"github.com/martian56/raven-ini" = "v0.8.0"
 ```
 
 ## Usage
